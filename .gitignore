@@ -1,0 +1,45 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Compilaciones
+build/
+dist/
+*.exe
+*.apk
+*.aab
+
+# Configuracion privada
+configuracion.py
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Registros de compilacion
+*.log
+compilacion_windows.txt
+compilacion_android.txt
+
+# Archivos de Windows
+desktop.ini
+Thumbs.db
+
+# Configuracion de editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Copias de codigo
+*.pycode
